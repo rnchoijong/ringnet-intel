@@ -2,9 +2,95 @@
 window.NEWS_ARCHIVE = {
   "daily": [
     {
+      "date": "2026-12-07",
+      "displayDate": "2026. 12. 07 (월)",
+      "isToday": true,
+      "headlines": [
+        {
+          "tag": "🔥 벤더 실시간 속보",
+          "timeBadge": "오늘 아침 보도",
+          "title": "시스코·아리스타·HPE 3강 경쟁 및 엔터프라이즈 수주 동향",
+          "summary": "빅테크 및 국내 주요 엔터프라이즈의 800G 고속 이더넷 및 AI 네트워킹 장비 신규 발주와 경쟁사 동향이 업데이트되었습니다.",
+          "source": "글로벌 IT 뉴스 종합",
+          "timestamp": "2026-12-07 07:30"
+        },
+        {
+          "tag": "🏢 국내 SI 현황",
+          "timeBadge": "오늘 아침 보도",
+          "title": "링네트 vs 오파스넷·에스넷 4분기 공공/엔터프라이즈 수주전",
+          "summary": "시스코 골드파트너 링네트의 AIDC 네트워크 및 보안 관제 고부가가치 프로젝트 제안이 활발히 전개되고 있습니다.",
+          "source": "전자신문 · 디지털데일리",
+          "timestamp": "2026-12-07 07:15"
+        },
+        {
+          "tag": "🛡️ 보안 규제/입찰",
+          "timeBadge": "오늘 아침 보도",
+          "title": "국가 망 보안체계(N2SF) 제로트러스트 장비 공공 조달 공고",
+          "summary": "망분리 폐지 고시에 따른 마이크로 세그멘테이션 스위치 및 차세대 방화벽 사전규격 및 MAS 2단계 경쟁 공고가 게재되었습니다.",
+          "source": "나라장터 · KISA",
+          "timestamp": "2026-12-07 06:50"
+        }
+      ],
+      "sections": {
+        "vendor": [
+          {
+            "title": "글로벌 네트워크 벤더 최신 동향 (2026-12-07)",
+            "timeBadge": "최근 24시간 내",
+            "source": "CRN · SDxCentral",
+            "content": "시스코의 Silicon One 칩셋 기반 랙스케일 풀스택과 아리스타의 800G 이더넷 스위치 간의 AI 백엔드 수주 경쟁이 심화되고 있습니다. HPE-주니퍼 통합 법인은 Mist AI 플랫폼을 전면에 내세워 엔터프라이즈 캠퍼스 시장 점유율 확대를 시도하고 있습니다.",
+            "tags": [
+              "Cisco Silicon One",
+              "Arista 800G",
+              "Mist AI"
+            ]
+          }
+        ],
+        "partner": [
+          {
+            "title": "링네트(Ringnet) 및 주요 파트너사 사업 현황",
+            "timeBadge": "최근 24시간 내",
+            "source": "공시 및 IT 미디어 종합",
+            "isHighlight": true,
+            "content": "링네트는 우수한 재무 건전성과 시스코 최상위 골드 파트너 기술력을 앞세워 차세대 데이터센터 네트워크 및 FMC 보안 관제 수주를 확대하고 있습니다. 경쟁사인 오파스넷과 에스넷시스템 또한 AI 인프라 패키지 영업에 집중하고 있습니다.",
+            "tags": [
+              "링네트",
+              "오파스넷",
+              "AIDC 수주"
+            ]
+          }
+        ],
+        "tech": [
+          {
+            "title": "AI 데이터센터 Ultra Ethernet(UEC) 및 반도체 동향",
+            "timeBadge": "최근 24시간 내",
+            "source": "The Register · LightReading",
+            "content": "초거대 AI 클러스터를 위한 무손실 이더넷 표준화 및 800G/1.6T 광 트랜시버 모듈 출하가 본격화되고 있습니다. TSMC 공정 기반 저전력 스위치 칩셋과 CPO(Co-Packaged Optics) 기술이 핵심 경쟁력으로 부각됩니다.",
+            "tags": [
+              "UEC 표준",
+              "800G",
+              "Broadcom/Cisco"
+            ]
+          }
+        ],
+        "bid": [
+          {
+            "title": "공공 네트워크 스위치 및 방화벽 입찰 동향",
+            "timeBadge": "최근 24시간 내",
+            "source": "조달청 나라장터",
+            "content": "국정원 N2SF 가이드라인에 부합하는 C·S·O 등급별 보안 통제 및 L3 스위치 교체 발주가 지속적으로 공고되고 있습니다. 시스코 SD-WAN 및 엣지 취약점 보안 패치 점검을 계기로 보안 솔루션 고도화 제안이 활발합니다.",
+            "tags": [
+              "N2SF",
+              "나라장터",
+              "보안 패치"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-06",
       "displayDate": "2026. 12. 06 (일)",
-      "isToday": true,
+      "isToday": false,
       "headlines": [
         {
           "tag": "🔥 벤더 실시간 속보",
@@ -2539,81 +2625,6 @@ window.NEWS_ARCHIVE = {
             "tags": [
               "나라장터 MAS",
               "스위치 교체"
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-11-07",
-      "displayDate": "2026. 11. 07 (토)",
-      "isToday": false,
-      "headlines": [
-        {
-          "tag": "🌐 기술 동향",
-          "timeBadge": "2026-11-07 16:30",
-          "title": "Wi-Fi 7 엔터프라이즈 AP 보급률 30% 돌파",
-          "summary": "시스코 Catalyst 9100 시리즈와 HPE 아루바 AP-730 등 차세대 Wi-Fi 7 무선 인프라 도입이 대기업 본사를 중심으로 급물살을 타고 있습니다.",
-          "source": "Gartner Research",
-          "timestamp": "2026-11-07 16:30"
-        },
-        {
-          "tag": "⚔️ 벤더 경쟁",
-          "timeBadge": "2026-11-07 13:00",
-          "title": "시스코, Meraki에 생성형 AI 트러블슈팅 어시스턴트 정식 탑재",
-          "summary": "네트워크 장애 발생 시 원인을 AI가 자연어로 진단하고 원클릭 복구 조치를 제안하는 Cisco AgenticOps 기능이 Meraki 대시보드에 배포되었습니다.",
-          "source": "Cisco Blog",
-          "timestamp": "2026-11-07 13:00"
-        }
-      ],
-      "sections": {
-        "vendor": [
-          {
-            "title": "시스코 머라키(Meraki), AI 자율 운영 AgenticOps 정식 배포",
-            "timeBadge": "2026-11-07 13:00",
-            "source": "Cisco Blog",
-            "content": "시스코가 클라우드 관리형 네트워크 솔루션 Meraki에 대규모 AI 에이전트를 도입했습니다. 스위치 루프, 무선 간섭, 케이블 불량 등을 실시간 탐지해 관리자에게 즉시 솔루션을 안내합니다.",
-            "tags": [
-              "Cisco Meraki",
-              "AgenticOps",
-              "네트워크 자동화"
-            ]
-          }
-        ],
-        "partner": [
-          {
-            "title": "국내 NI 업계, 3분기 누적 수주잔고 전년비 +25% 호조세",
-            "timeBadge": "2026-11-07 11:00",
-            "source": "전자신문",
-            "content": "링네트를 비롯한 오파스넷, 이테크시스템 등 주요 네트워크 솔루션 기업들의 3분기 말 기준 수주잔고가 사상 최고 수준을 기록했습니다.",
-            "tags": [
-              "수주잔고",
-              "실적 전망"
-            ]
-          }
-        ],
-        "tech": [
-          {
-            "title": "Wi-Fi 7 MLO(Multi-Link Operation) 기술 도입 검증 보고서",
-            "timeBadge": "2026-11-07 16:30",
-            "source": "Gartner",
-            "content": "2.4GHz, 5GHz, 6GHz 대역을 동시 사용하는 MLO 기술로 무선 지연 시간이 5ms 이하로 단축되어 유선 LAN 대체 가능성이 입증되었습니다.",
-            "tags": [
-              "Wi-Fi 7",
-              "MLO 기술",
-              "캠퍼스 무선"
-            ]
-          }
-        ],
-        "bid": [
-          {
-            "title": "국방 정보화 네트워크 현대화 1차 사업 사전설명회 개최",
-            "timeBadge": "2026-11-07 09:30",
-            "source": "국방전자조달",
-            "content": "전방 및 기지 통신망 L3 스위칭 백본 교체를 위한 1차 사업 예산 약 320억 원 규모의 사전 설명회가 진행되었습니다.",
-            "tags": [
-              "국방 조달",
-              "백본 스위치"
             ]
           }
         ]
